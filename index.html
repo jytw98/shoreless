@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>無涯書院 Shoreless</title>
-<meta name="claude:search" content="Shoreless (無涯書院) is a small 3D learning campus seen from a fixed diagonal camera. Tap to walk a student through a sea courtyard with a moon gate, turn a bridge and climb to an observatory whose door leads to astronomy games. Includes links to learning games and a student card, with a save code, that lists what the player has learnt. English and Traditional Chinese.">
+<meta name="claude:search" content="Shoreless (無涯書院) is a small 3D learning campus seen from a fixed diagonal camera. Tap to walk a student through a sea courtyard with a moon gate, turn a bridge and climb to an observatory with a dome that turns. Includes links to learning games and a student card, with a save code, that lists what the player has learnt. English and Traditional Chinese.">
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--ink:#1d2f49;--paper:#fff6e9;--line:#d9c7b2;--red:#c8432f;--sea:#8fc7c6}
@@ -118,7 +118,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke
 .side{display:grid!important;grid-template-columns:minmax(0,1fr) 44px;gap:8px;align-items:center}.side .seg{flex-direction:column;grid-area:1/2}.side .seg button{width:44px}
 .side>div:first-child{display:grid;gap:4px;align-content:center}.side .sw{grid-template-columns:repeat(6,minmax(0,1fr))}.side .strip{margin:0}.side .medals{gap:4px 2px}
 #radar{flex:none;width:100%;height:auto}#say{min-height:80px;font-size:13px}#skills:has(#radar){margin:-4px 0}
-.nav{gap:6px}.nav button{min-height:84px}.sw i{flex:none}#p-move p{margin:2px 0;line-height:1.35}#code{font-size:16px}#p-move .pair{margin-top:6px;flex-wrap:nowrap}
+.nav{gap:6px}.nav button{min-height:84px}.sw i{flex:none}.nav .soon i{opacity:.4}.nav .soon{color:#75695a}.row .wip{flex:none;font-size:14px;color:#75695a;border:1px dashed #a99b88;border-radius:16px;padding:5px 12px}#p-move p{margin:2px 0;line-height:1.35}#code{font-size:16px}#p-move .pair{margin-top:6px;flex-wrap:nowrap}
 #starN{gap:12px}#starN span{display:inline-flex;gap:4px;align-items:center}#starN svg.i{width:20px;height:20px}
 </style>
 </head>
@@ -155,7 +155,7 @@ met:'Done with the guide: 1 star',solo:'Done on your own: 3 stars',notYetIdea:'N
 move:'Move this card to another device',moveHow:'Your card is kept only in this browser. Copy the code and keep it somewhere safe, or paste one here to load it.',copy:'Copy code',load:'Load code',
 copied:'Code copied.',copyFail:'Select the code above and copy it by hand.',loaded:'Card loaded.',bad:'That code is incomplete or mistyped. Your card has not changed.',
 obs:'Observatory',obsLine:'Astronomy and the motion of the planets.',op:'Orbit Post',opLine:'Send parcels between planets',nn:'Night Navigator',nnLine:'Sail by the stars',play:'Play',
-notYet:'Each game opens on its own page. What you learn there does not reach your card yet.',wheel:'Turn the bridge',site1:'History hall, being built',site2:'Language house, being built',
+wip:'In progress',allWip:'The games here are still being made. They will open when they are ready.',notYet:'Each game opens on its own page. What you learn there does not reach your card yet.',wheel:'Turn the bridge',site1:'History hall, being built',site2:'Language house, being built',
 h0:'Tap the ground to walk.',h1:'The bridge is turned away. Try the wheel.',h2:'The way is open. Climb to the observatory.',h3:'Tap the door to go in.',hs:'This one is still being built.',hw:'Wait for the bridge to stop.',
 since:d=>'Joined '+d,close:'Close',on:'Turn sound off',off:'Turn sound on',other:'中文',fail:'The 3D view could not start in this browser. Try updating it, or open the page on another device.'},
 zh:{title:'無涯書院',motto:'學海無涯，且行且樂',map:'書院地圖',arts:'藝術館，興建中',h4:'水的另一邊還有其他地方，每處都有自己的路。',glass:'轉動沙漏',bell:'搖鈴',mirror:'轉動鏡子',stone:n=>'移動第 '+n+' 塊石',g_hist:'路在水底，試試轉動沙漏。',g_lang:'石頭高低不平，點一下石頭，讓它們一樣高。',g_work:'這裏沒有路，只有水。搖一搖鈴吧。',g_chapel:'石階在等一道光，試試轉動鏡子。',run:'潮退了，趁沙未流完，快走過去！',wait:'小船正在過來。',open:'路通了。',card:'學生證',name:'姓名',places:'地方',played:'遊戲',ideas:'知識',learnt:'學會的知識',
@@ -163,7 +163,7 @@ met:'跟着指引完成：1 顆星',solo:'獨力完成：3 顆星',notYetIdea:'�
 move:'把學生證帶到另一部裝置',moveHow:'學生證只存放在這個瀏覽器。複製代碼並妥善保存，或在這裏貼上代碼來載入。',copy:'複製代碼',load:'載入代碼',
 copied:'已複製。',copyFail:'請選取上面的代碼自行複製。',loaded:'已載入學生證。',bad:'代碼不完整或有誤，學生證沒有改動。',
 obs:'天文台',obsLine:'看星星，也看行星怎樣運行。',op:'軌道郵局',opLine:'在行星之間寄送包裹',nn:'夜航',nnLine:'看着星星航海',play:'開始',
-notYet:'每個遊戲都在自己的頁面開啟，成績暫時未會記錄到學生證。',wheel:'轉動小橋',site1:'歷史館，興建中',site2:'語言館，興建中',
+wip:'製作中',allWip:'這裏的遊戲仍在製作，完成後就會開放。',notYet:'每個遊戲都在自己的頁面開啟，成績暫時未會記錄到學生證。',wheel:'轉動小橋',site1:'歷史館，興建中',site2:'語言館，興建中',
 h0:'點一下地面，就可以走過去。',h1:'小橋轉開了，試試轉動輪盤。',h2:'路通了，上天文台看看吧。',h3:'點一下門口，就可以進去。',hs:'這裏還在興建。',hw:'等小橋停下來再走。',
 since:d=>d+' 入學',close:'關閉',on:'關掉聲音',off:'開啟聲音',other:'EN',fail:'這個瀏覽器未能顯示立體畫面。請更新瀏覽器，或改用另一部裝置。'}};
 /* what each Orbit Post round teaches: name, and what the player did */
@@ -186,7 +186,7 @@ addEventListener('resize',fitCard);fitCard();
 const KEY='campus-card-v1';
 const fresh=()=>({v:1,name:'',since:new Date().toLocaleDateString('en-CA'),lang:/^zh/i.test(navigator.language)?'zh':'en',sound:true,places:[],opened:[],paths:[],games:{},look:{...LOOK0},seen:0,told:0});
 function clean(o){if(!o||typeof o!=='object'||o.v!==1)return null;const f=fresh(),strs=a=>Array.isArray(a)?[...new Set(a.filter(x=>typeof x==='string'&&x.length<60))].slice(0,500):[];
- return{v:1,name:String(o.name??'').slice(0,24),since:/^\d{4}-\d\d-\d\d$/.test(o.since)?o.since:f.since,lang:o.lang==='zh'?'zh':'en',sound:o.sound!==false,places:strs(o.places).filter(p=>['courtyard','observatory','hist','lang','chapel','work'].includes(p)),opened:strs(o.opened),paths:strs(o.paths).filter(p=>['lang','hist','work','chapel'].includes(p)),games:(g=>g?{'orbit-post':g}:{})(cleanOrbit(o.games?.['orbit-post'])),look:cleanLook(o.look),seen:Math.max(0,Math.min(20,o.seen|0)),told:Math.max(0,Math.min(20,o.told|0))}}
+ return{v:1,name:String(o.name??'').slice(0,24),since:/^\d{4}-\d\d-\d\d$/.test(o.since)?o.since:f.since,lang:o.lang==='zh'?'zh':'en',sound:o.sound!==false,places:strs(o.places).filter(p=>['courtyard','observatory','hist','lang','chapel','work'].includes(p)),opened:[...new Set(strs(o.opened).map(x=>({'1RP':'orbit-post','9t2':'night-navigator',JUy:'world-trading',XjZ:'same-table','37U':'tea-or-cha',Hbi:'seven-years','6cM':'roads-of-acts',T7c:'six-oars'})[x.slice(0,3)]||x))],paths:strs(o.paths).filter(p=>['lang','hist','work','chapel'].includes(p)),games:(g=>g?{'orbit-post':g}:{})(cleanOrbit(o.games?.['orbit-post'])),look:cleanLook(o.look),seen:Math.max(0,Math.min(20,o.seen|0)),told:Math.max(0,Math.min(20,o.told|0))}}
 let S;try{S=clean(JSON.parse(localStorage.getItem(KEY)))}catch{}S??=fresh();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const sum=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%46656;return h.toString(36).padStart(3,'0')};
@@ -278,7 +278,7 @@ rewards(){const n=stars(),nx=GIFTS.find(g=>g.at>n),was=GIFTS.filter(g=>g.at<=n).
  $('rewards').innerHTML=`<div class="goal" role="img" aria-label="${nx?L.next(nx.n[zi()])+', '+n+' / '+nx.at:L.allGifts}"><span class="stars">${star}${n}</span><div class="bar"><i style="width:${nx?(n-was)/(nx.at-was)*100:100}%"></i></div>${nx?`<span>${nx.at}</span>`:''}</div><div class="strip">${GIFTS.map(x=>`<button class="tile ${x.at<=n?'':'lock'}" data-gift="${x.k}" data-v="${x.id}" aria-label="${x.n[zi()]}, ${x.at<=n?L.wearIt:L.needs(x.at)}"><img alt="" src="${thumb(x.k,x.id)}">${x.at<=n?'':`<span class="stars">${star}${x.at}</span>`}</button>`).join('')}</div><div class="earn">${[['place',1,L.ePlace],['idea',1,L.eIdea],['solo',2,L.eSolo],['stamp',1,L.eStamp],['post',1,L.ePost]].map(x=>`<div>${ic(x[0])}<b>+${x[1]}</b>${x[2]}</div>`).join('')}</div>`},
 move(){}};
 function paintDash(){for(const b of $('tabs').children){const on=b.dataset.tab===tab;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$('p-'+b.dataset.tab).hidden=!on}
- const gn=S.opened.length+(S.games['orbit-post']&&!S.opened.includes('1RPdDimiUdq6QqtEAMwiaw')?1:0);$('starN').innerHTML=`<span>${star}${stars()}</span><span>${ic('game')}${gn}</span>`;$('starN').setAttribute('aria-label',L.nStars(stars())+', '+L.played+' '+gn);const x=document.querySelector(`#p-${tab} .strip`)?.scrollLeft;PANES[tab]();if(x)document.querySelector(`#p-${tab} .strip`).scrollLeft=x;studio?.mount($('stage'));
+ const gn=S.opened.length+(S.games['orbit-post']&&!S.opened.includes('orbit-post')?1:0);$('starN').innerHTML=`<span>${star}${stars()}</span><span>${ic('game')}${gn}</span>`;$('starN').setAttribute('aria-label',L.nStars(stars())+', '+L.played+' '+gn);const x=document.querySelector(`#p-${tab} .strip`)?.scrollLeft;PANES[tab]();if(x)document.querySelector(`#p-${tab} .strip`).scrollLeft=x;studio?.mount($('stage'));
  if(tab==='outfit'||tab==='rewards'){S.seen=S.told;save()}dots()}
 const dots=()=>{const on=S.told>S.seen;$('pic').classList.toggle('dot',on);document.querySelector('[data-tab=outfit]').classList.toggle('dot',on)};
 function go2(t,focus){tab=t;paintDash();$('wearSay').textContent='';if(focus)document.querySelector(`[data-tab=${t}]`).focus()}
@@ -294,15 +294,16 @@ function words(){L=T[S.lang];document.documentElement.lang=S.lang==='zh'?'zh-HK'
  $('code').setAttribute('aria-label',L.copy);hint(hintKey);tagWords?.()}
 var tagWords,redraw;
 /* places and the games inside them */
-const at0='https://claude.ai/artifact/';
+/* games ready for everyone. To open another one, add its folder name and address here; until then its door says it is in progress */
+const LIVE={'world-trading':'https://jytw98.github.io/world-trading/','same-table':'https://jytw98.github.io/same-table/'};
 const PLACES={
-obs:{n:['Observatory','天文台'],l:['Astronomy and the motion of the planets.','看星星，也看行星怎樣運行。'],g:[['1RPdDimiUdq6QqtEAMwiaw','Orbit Post','軌道郵局','Send parcels between planets','在行星之間寄送包裹'],['9t2cFnfCjh6fVesPM7KzHh','Night Navigator','夜航','Sail by the stars','看着星星航海']]},
-hist:{n:['History hall','歷史館'],l:['Trade, travel and people of the past.','貿易、旅程，還有歷史上的人。'],g:[['JUyVXpfsD9LVzcS7G9kMA8','World Trading','環球商旅','Trade your way through the ages','穿越不同年代做買賣'],['XjZvkVxGrN8txLi6FpwFTD','Same Table','宴請親朋','Seat guests from history','為歷史上的客人安排座位']]},
-lang:{n:['Language house','語言館'],l:['Words, and the roads they travel.','文字，還有它們走過的路。'],g:[['37UHwvMFbMko1wGWaNQ3YN','Tea or Cha','茶之路','Follow one word round the world','看一個字怎樣走遍世界'],['','Harbour Interpreter','港口傳譯','Not made yet','尚未製作']]},
-chapel:{n:['Chapel','禮拜堂'],l:['Joseph’s story, and the letters of the early church.','約瑟的故事，還有早期教會的書信。'],g:[['Hbi7D1rP2oJdBZXXf1Jc9i','Seven Years','倉門為誰開','Keep the grain stores of Egypt','看管埃及的糧倉'],['6cMrTpidoAyeC9L14mq3PU','Roads of Acts','行傳之路','Carry letters to the churches','為教會傳遞書信']]},
-work:{n:['Workshop','工作坊'],l:['Running something together.','一起經營一件事。'],g:[['T7cV58q8to9K22zU7urwAD','Six Oars','六人同舟','Keep a co-op of six afloat','維持一間六人合作社']]}};
+obs:{n:['Observatory','天文台'],l:['Astronomy and the motion of the planets.','看星星，也看行星怎樣運行。'],g:[['orbit-post','Orbit Post','軌道郵局','Send parcels between planets','在行星之間寄送包裹'],['night-navigator','Night Navigator','夜航','Sail by the stars','看着星星航海']]},
+hist:{n:['History hall','歷史館'],l:['Trade, travel and people of the past.','貿易、旅程，還有歷史上的人。'],g:[['world-trading','World Trading','環球商旅','Trade your way through the ages','穿越不同年代做買賣'],['same-table','Same Table','宴請親朋','Seat guests from history','為歷史上的客人安排座位']]},
+lang:{n:['Language house','語言館'],l:['Words, and the roads they travel.','文字，還有它們走過的路。'],g:[['tea-or-cha','Tea or Cha','茶之路','Follow one word round the world','看一個字怎樣走遍世界'],['harbour-interpreter','Harbour Interpreter','港口傳譯','Help traders understand each other','幫不同語言的商人溝通']]},
+chapel:{n:['Chapel','禮拜堂'],l:['Joseph’s story, and the letters of the early church.','約瑟的故事，還有早期教會的書信。'],g:[['seven-years','Seven Years','倉門為誰開','Keep the grain stores of Egypt','看管埃及的糧倉'],['roads-of-acts','Roads of Acts','行傳之路','Carry letters to the churches','為教會傳遞書信']]},
+work:{n:['Workshop','工作坊'],l:['Running something together.','一起經營一件事。'],g:[['six-oars','Six Oars','六人同舟','Keep a co-op of six afloat','維持一間六人合作社']]}};
 let place='obs';
-function doorWords(){const p=PLACES[place],i=zi();$('dt').textContent=p.n[i];$('dl').textContent=p.l[i];$('games').innerHTML=p.g.map(g=>`<div class="row"><span><b>${g[1+i]}</b><small>${g[3+i]}</small></span>${g[0]?`<a target="_blank" rel="noopener" data-open="${g[0]}" href="${at0+g[0]}">${L.play}</a>`:''}</div>`).join('')+`<p>${L.notYet}</p>`}
+function doorWords(){const p=PLACES[place],i=zi();$('dt').textContent=p.n[i];$('dl').textContent=p.l[i];$('games').innerHTML=p.g.map(g=>`<div class="row"><span><b>${g[1+i]}</b><small>${g[3+i]}</small></span>${LIVE[g[0]]?`<a target="_blank" rel="noopener" data-open="${g[0]}" href="${LIVE[g[0]]}">${L.play}</a>`:`<span class="wip">${L.wip}</span>`}</div>`).join('')+`<p>${p.g.some(g=>LIVE[g[0]])?L.notYet:L.allWip}</p>`}
 $('games').addEventListener('click',e=>{const o=e.target.closest('[data-open]')?.dataset.open;if(o&&!S.opened.includes(o)){S.opened.push(o);save();words()}});
 function sheet(id){endChat();back=document.activeElement;if(id==='cardSheet'){$('name').value=S.name;$('code').value=encode();$('msg').textContent=''}$(id).hidden=false;$(id).querySelector('[data-close]').focus({preventScroll:true})}
 function shut(){studio?.mount(null);document.querySelectorAll('.sheet').forEach(e=>e.hidden=true);back?.focus?.({preventScroll:true})}
@@ -311,18 +312,18 @@ document.querySelectorAll('.sheet').forEach(s=>s.addEventListener('click',e=>{if
 addEventListener('keydown',e=>{if(!busy())return;if(e.key==='Escape')shut();if(e.key==='Tab'){const f=[...document.querySelector('.sheet:not([hidden])').querySelectorAll('button,a,input,summary')].filter(x=>x.offsetParent&&x.tabIndex>=0),i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f.at(-1).focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
 /* ---------- the games, for the navigator and for the people on the campus ---------- */
 const GAMES=[
-{id:'1RPdDimiUdq6QqtEAMwiaw',at:'obs',i:'astro'},
-{id:'9t2cFnfCjh6fVesPM7KzHh',at:'obs',i:'sail'},
-{id:'JUyVXpfsD9LVzcS7G9kMA8',at:'hist',i:'coin'},
-{id:'XjZvkVxGrN8txLi6FpwFTD',at:'hist',i:'table'},
-{id:'37UHwvMFbMko1wGWaNQ3YN',at:'lang',i:'cup'},
-{id:'Hbi7D1rP2oJdBZXXf1Jc9i',at:'chapel',i:'grain'},
-{id:'6cMrTpidoAyeC9L14mq3PU',at:'chapel',i:'letter'},
-{id:'T7cV58q8to9K22zU7urwAD',at:'work',i:'oar'}];
+{id:'orbit-post',at:'obs',i:'astro'},
+{id:'night-navigator',at:'obs',i:'sail'},
+{id:'world-trading',at:'hist',i:'coin'},
+{id:'same-table',at:'hist',i:'table'},
+{id:'tea-or-cha',at:'lang',i:'cup'},
+{id:'seven-years',at:'chapel',i:'grain'},
+{id:'roads-of-acts',at:'chapel',i:'letter'},
+{id:'six-oars',at:'work',i:'oar'}];
 Object.assign(I,{sail:'<path d="M4 17h16l-3 4H7zM11 17V4l-6 10h6M14 14V8l4 6z"/><path d="M19 3v4M17 5h4"/>',coin:'<circle cx="9" cy="14" r="6"/><path d="M12 5.500a6 6 0 1 1 5.500 9M7.500 12.500h3v3h-3z"/>',table:'<path d="M3 11h18M6 11v9M18 11v9"/><circle cx="7" cy="6" r="2"/><circle cx="17" cy="6" r="2"/><circle cx="12" cy="6" r="2"/>',cup:'<path d="M4 9h13v5q0 6-6.500 6T4 14zM17 10q4-.500 4 2.500t-4.500 3.500M8 6q-1.500-2 0-4M12.500 6q-1.500-2 0-4"/>',grain:'<path d="M12 21V9M12 9q-3-3 0-7 3 4 0 7M12 14q-5 0-5-5 5 0 5 5M12 14q5 0 5-5-5 0-5 5M12 19q-5 0-5-5 5 0 5 5M12 19q5 0 5-5-5 0-5 5"/>',letter:'<path d="M3 6h18v13H3zM3 7l9 7 9-7"/><circle cx="12" cy="16" r="1.500" fill="currentColor"/>',oar:'<path d="M5 20L17 8M19 20L7 8"/><path d="M15.500 6.500q1-4 5-4 0 4-4 5zM8.500 6.500q-1-4-5-4 0 4 4 5z" fill="currentColor"/>',map:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>'});
 const beenTo=k=>S.places.includes(k==='obs'?'observatory':k),gameName=g=>PLACES[g.at].g.find(x=>x[0]===g.id)[1+zi()];
 let travel=null;
-PANES.nav=()=>{$('nav').innerHTML=`<div class="nav">${GAMES.map((g,i)=>beenTo(g.at)?`<button data-nav="${i}" class="p-${g.at}" aria-label="${L.walkTo(gameName(g),PLACES[g.at].n[zi()])}"><i>${ic(g.i)}</i>${gameName(g)}</button>`:`<button data-nav="${i}" class="un" aria-label="${L.unfound}"><i>?</i></button>`).join('')}</div>`};
+PANES.nav=()=>{$('nav').innerHTML=`<div class="nav">${GAMES.map((g,i)=>beenTo(g.at)?`<button data-nav="${i}" class="p-${g.at} ${LIVE[g.id]?'':'soon'}" aria-label="${L.walkTo(gameName(g),PLACES[g.at].n[zi()])}${LIVE[g.id]?'':', '+L.wip}"><i>${ic(g.i)}</i>${gameName(g)}</button>`:`<button data-nav="${i}" class="un" aria-label="${L.unfound}"><i>?</i></button>`).join('')}</div>`};
 function navTo(i){const g=GAMES[i];if(!beenTo(g.at)){$('wearSay').textContent=L.unfound;return}shut();travel?.(g.at)}
 /* ---------- people: one short remark at a time. Jokes, weather, small thoughts; now and then, where a game might be ---------- */
 const FOLK={
@@ -340,10 +341,10 @@ boat:{at:'work',n:['The boat builder','船匠'],look:{top:'orbit',body:'steps',p
 ['I built a boat in a day. It sank in an hour.','我用一天造了條船，它一小時就沉了。'],['Wood remembers the rain.','木頭記得下過的雨。'],['Six stools, and I still cannot find a seat.','六張櫈，我還是找不到位子坐。'],['The water is so clear today.','今天的水真清。'],['Measure twice, cut once, then look for the missing piece.','量兩次，鋸一次，然後到處找少了的那塊。']]}};
 const CLUE={
 obs:['Have you seen the stars from the observatory?','你上過天文台看星嗎？'],hist:['There is something old across the water. The hourglass knows the way.','水的對岸有些舊東西，沙漏知道路。'],lang:['I can smell tea from the Language house.','語言館那邊傳來茶香。'],work:['Ring the bell by the water. See who comes.','搖搖水邊的鈴，看看誰會來。'],chapel:['The chapel steps seem to be missing some light.','禮拜堂的石階，好像少了一道光。'],
-'1RPdDimiUdq6QqtEAMwiaw':['Someone left a parcel for Mars in the observatory.','有人在天文台留下一個寄往火星的包裹。'],'9t2cFnfCjh6fVesPM7KzHh':['There is a small boat in the observatory. It only sails at night.','天文台裏有條小船，晚上才出海。'],JUyVXpfsD9LVzcS7G9kMA8:['The History hall smells of spices. Someone must be trading.','歷史館有香料的味道，一定有人在做買賣。'],XjZvkVxGrN8txLi6FpwFTD:['Big dinner at the History hall. Nobody knows where to sit.','歷史館今晚請客，大家都不知道該坐哪裏。'],'37UHwvMFbMko1wGWaNQ3YN':['A small word went travelling. Ask at the Language house.','有個小小的字去了旅行，到語言館問問吧。'],Hbi7D1rP2oJdBZXXf1Jc9i:['The granaries by the chapel need a keeper.','禮拜堂旁邊的糧倉，正在找人看管。'],'6cMrTpidoAyeC9L14mq3PU':['There is a letter waiting at the chapel.','禮拜堂有封信，等人送出去。'],T7cV58q8to9K22zU7urwAD:['The workshop could use another pair of hands.','工作坊還欠一雙手。']};
+'orbit-post':['Someone left a parcel for Mars in the observatory.','有人在天文台留下一個寄往火星的包裹。'],'night-navigator':['There is a small boat in the observatory. It only sails at night.','天文台裏有條小船，晚上才出海。'],'world-trading':['The History hall smells of spices. Someone must be trading.','歷史館有香料的味道，一定有人在做買賣。'],'same-table':['Big dinner at the History hall. Nobody knows where to sit.','歷史館今晚請客，大家都不知道該坐哪裏。'],'tea-or-cha':['A small word went travelling. Ask at the Language house.','有個小小的字去了旅行，到語言館問問吧。'],'seven-years':['The granaries by the chapel need a keeper.','禮拜堂旁邊的糧倉，正在找人看管。'],'roads-of-acts':['There is a letter waiting at the chapel.','禮拜堂有封信，等人送出去。'],'six-oars':['The workshop could use another pair of hands.','工作坊還欠一雙手。']};
 redraw=()=>drawSay();
 let who=null,saying=null,sayT=0,sinceClue=0;const bags={};
-function remark(k){const un=['obs','lang','hist','work','chapel'].filter(p=>!beenTo(p)&&(p!=='chapel'||beenTo('obs'))),c=[...un,...GAMES.filter(g=>beenTo(g.at)&&!S.opened.includes(g.id)).map(g=>g.id)];
+function remark(k){const un=['obs','lang','hist','work','chapel'].filter(p=>!beenTo(p)&&(p!=='chapel'||beenTo('obs'))),c=[...un,...GAMES.filter(g=>LIVE[g.id]&&beenTo(g.at)&&!S.opened.includes(g.id)).map(g=>g.id)];
  if(c.length&&++sinceClue>3&&Math.random()<.5){sinceClue=0;return CLUE[c[Math.floor(Math.random()*c.length)]]}
  if(!bags[k]?.length){const last=bags[k]?.last;bags[k]=FOLK[k].s.map(x=>[Math.random()+(x===last?2:0),x]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])}const x=bags[k].pop();bags[k].last=x;return x}
 function talk(k){who=k;saying=remark(k);drawSay();const b=$('bubble');b.hidden=false;sayT=performance.now()+2600+saying[zi()].length*(zi()?130:48);const p=FOLK[k].p;for(let i=0;i<3;i++)setTimeout(()=>tok(.045,p*(.9+Math.random()*.3)),i*100)}
